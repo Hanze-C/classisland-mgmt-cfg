@@ -1,0 +1,16 @@
+{
+    "ServerKind": 0,
+    "OrganizationName": "冷星科创·次元星光",
+    "ClassPlanSource": {
+        "Value": "https://ci.hanze.icu/v1/classplans.json",
+        "Version": 1
+    },
+    "TimeLayoutSource": {
+        "Value": "https://ci.hanze.icu/v1/timelayouts.json",
+        "Version": 1
+    },
+    "SubjectsSource": {
+        "Value": "https://ci.hanze.icu/v1/subjects.json",
+        "Version": 1
+    }
+}
